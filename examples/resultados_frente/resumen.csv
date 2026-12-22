@@ -1,0 +1,13 @@
+arteria,capa,direccion,pico_F_A_kPa,CTOD_pico_mm,CMOD_pico_mm,fraccion_Gf_disipada,pasos,pasos_con_retroceso
+coronaria,intima,circ,271.8,0.0511,0.2109,0.980,379,48
+coronaria,intima,axial,249.8,0.0521,0.1345,0.968,60,5
+coronaria,media,circ,149.2,0.0414,0.2198,0.992,187,65
+coronaria,media,axial,293.0,0.0222,0.1255,0.990,129,3
+coronaria,adventicia,circ,1099.7,0.0162,0.0851,0.990,132,8
+coronaria,adventicia,axial,840.1,0.0217,0.1152,0.989,106,6
+aorta,intima,circ,228.2,0.1088,0.2936,0.969,64,6
+aorta,intima,axial,226.2,0.1093,0.2812,0.966,67,8
+aorta,media,circ,564.4,0.1024,0.4893,0.991,142,9
+aorta,media,axial,386.5,0.2373,0.6502,0.965,71,5
+aorta,adventicia,circ,728.5,0.0587,0.4928,0.992,359,179
+aorta,adventicia,axial,729.9,0.0703,0.4941,0.992,374,187

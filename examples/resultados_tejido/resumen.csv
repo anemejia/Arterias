@@ -1,0 +1,13 @@
+arteria,capa,direccion,ft_kPa,Gf_J_m2,pico_F_A_kPa,CTOD_pico_mm,CMOD_pico_mm,F_final_sobre_pico,CTOD_final_mm,retroceso_post_pico
+coronaria,intima,circ,394.0,20.7,223.0245,0.052,0.2239,0.1604,0.6864,False
+coronaria,intima,axial,391.0,20.7,208.87,0.0468,0.1263,0.0,0.78,False
+coronaria,media,circ,446.0,10.3,135.2142,0.0416,0.2182,0.3544,0.39,False
+coronaria,media,axial,419.0,10.3,246.2373,0.0208,0.127,0.1408,0.78,False
+coronaria,adventicia,circ,1430.0,33.2,970.1011,0.0104,0.0811,0.0577,0.78,False
+coronaria,adventicia,axial,1300.0,33.2,729.729,0.0104,0.1017,0.1047,0.4992,False
+aorta,intima,circ,394.0,42.3,193.7259,0.0942,0.2708,0.0,1.57,False
+aorta,intima,axial,391.0,42.3,192.1422,0.0942,0.2574,0.0,1.57,False
+aorta,media,circ,1474.0,107.0,493.0676,0.1465,0.5229,0.1793,1.5386,False
+aorta,media,axial,579.0,124.5,326.6782,0.2198,0.6279,0.1612,1.57,False
+aorta,adventicia,circ,3880.0,42.3,468.5744,0.0002,0.4294,0.9652,0.3245,True
+aorta,adventicia,axial,3880.0,42.3,467.2056,0.0002,0.4208,0.9321,0.1675,True
